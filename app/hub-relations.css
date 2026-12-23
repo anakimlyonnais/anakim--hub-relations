@@ -1,0 +1,18 @@
+/* Module Relations : couleurs du thème HUB (clair et sombre). */
+body:has(nav button[data-v="relations"][aria-current="true"]) #view>.stack>.row.between:first-child h2::before{content:"Gestion des relations"}
+body[data-off~="contacts"] #tabs button[data-v="relations"]{display:none!important}
+.rel-table td{height:52px}
+.rel-name,.rel-card{background:none;border:0;padding:0;color:inherit;font:inherit;font-weight:600;cursor:pointer;text-align:left}
+.rel-name{display:flex;align-items:center;gap:10px;min-height:40px}
+.rel-av{display:inline-flex;flex:none;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#1F3657;color:#F5C445;font-size:12px;font-weight:700}
+.rel-av.big{width:52px;height:52px;font-size:16px}
+.rel-badge{display:inline-block;border:1px solid var(--chipline);border-radius:99px;padding:2px 10px;font-size:13px;font-weight:700}
+.rel-badge.prospects{color:var(--warn)}.rel-badge.clients{color:var(--accent-ink)}.rel-badge.equipe{color:var(--ok)}.rel-badge.archives{color:var(--muted)}
+.rel-side{position:fixed;top:0;right:0;bottom:0;z-index:19;width:420px;max-width:100%;box-sizing:border-box;overflow-y:auto;background:var(--surface);border-left:1px solid var(--line);box-shadow:-20px 0 40px rgba(31,54,87,.25);padding:66px 20px 20px;display:flex;flex-direction:column;gap:14px}
+.rel-head{display:flex;gap:14px;align-items:center}
+.rel-block{border-top:1px solid var(--line);padding-top:10px;display:flex;flex-direction:column;gap:6px}
+.rel-block h4,.rel-block p,.rel-head h3{margin:0}
+.rel-note{white-space:pre-line}
+.rel-call{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.rel-side a.btn{text-decoration:none;display:inline-flex;align-items:center}
+@media (max-width:700px){.rel-side{width:100%;bottom:64px}}

@@ -1,0 +1,24 @@
+{
+  "name": "HUB Relations",
+  "description": "Variante de HUB : contacts, pipeline et liste d'appels réunis dans un seul écran.",
+  "category": "crm",
+  "platforms": [
+    "web"
+  ],
+  "features": [
+    "Liste triable par catégorie",
+    "Vue pipeline",
+    "Liste d'appels d'après les derniers contacts",
+    "Fiche personne"
+  ],
+  "dependencies": [
+    "HUB Core (ou une application hôte équivalente)"
+  ],
+  "license": "MIT",
+  "permissions": [],
+  "icon": "auto",
+  "screenshots": [],
+  "owner": "Anakim",
+  "schema": 1,
+  "version": "v1.0.0"
+}
